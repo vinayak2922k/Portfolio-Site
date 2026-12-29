@@ -76,20 +76,30 @@ const portfolioContext = {
       ],
     },
     {
-      role: "Campus Mantri",
+      role: "Campus Ambassador / Campus Mantri",
       company: "GeeksforGeeks",
       location: "Alwar, Rajasthan, India",
-      period: "2026 – Present",
+      period: "Jun 2026 – Nov 2026",
       type: "Campus Ambassador",
       responsibilities: [
-        "Promoted DSA and competitive coding culture among fellow students on campus",
+        "Represented GeeksforGeeks on campus, promoting technical learning, coding culture, developer community engagement, and opportunities for students to improve their technical skills",
         "Actively participated in and encouraged the daily Problem of the Day (POTD) initiative",
         "Organized coding awareness activities, workshops, and student engagement events",
-        "Represented GeeksforGeeks as an official campus point-of-contact",
+        "Served as an official campus point-of-contact",
       ],
       achievements: [
         "Grew campus coding community participation through consistent event organization and peer mentorship",
-        "Earned the official GeeksforGeeks Campus Mantri Certificate",
+        "Earned the official GeeksforGeeks Campus Mantri Certificate and Letter of Recommendation",
+      ],
+    },
+    {
+      role: "Associate Software Engineer – Java Developer",
+      company: "Prodesk IT",
+      period: "Sep 2026 – Present",
+      type: "Internship (Currently Working)",
+      responsibilities: [
+        "Currently working as an Associate Software Engineer Intern at Prodesk IT, focusing on Java Development and strengthening software engineering skills through practical development experience",
+        "Learning and developing in Core Java, Object-Oriented Programming, Java-based application development, backend development concepts, enterprise application architecture, and software engineering practices",
       ],
     },
   ],
@@ -139,11 +149,39 @@ const portfolioContext = {
         "Built file upload, notification dispatch, and dashboard features for a complete production-ready platform",
       ],
     },
+    {
+      title: "ETERNA SAFE",
+      type: "Winner – TECHSPARK Internal Hackathon, MITRC",
+      year: "2026",
+      tech: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "SQLite",
+        "Web Crypto API",
+        "AES-256-GCM",
+        "PBKDF2",
+        "JWT",
+        "Bcrypt",
+        "Vitest",
+      ],
+      description:
+        "Your Digital Legacy. Protected by Zero-Knowledge Cryptography. A privacy-first digital " +
+        "legacy vault designed to protect sensitive digital assets, credentials, confidential notes, " +
+        "and final instructions through client-side encryption and secure inheritance mechanisms. " +
+        "Team Leader: Vinayak Sharma; Team Members: Ritika Sani and Shivansh Yadav.",
+      keyOutcomes: [
+        "AES-256-GCM client-side encryption with PBKDF2 key derivation (600,000 iterations) and browser-side key reconstruction and decryption",
+        "Seven-stage Dead Man's Switch finite-state machine with automated check-ins, reminders, and escalation workflow",
+        "2-of-2 XOR split-key inheritance mechanism with nominee OTP verification and a SHA-256 tamper-evident audit chain",
+        "162 passing automated tests across 16 test suites; Winner – TECHSPARK Internal Hackathon, MITRC",
+      ],
+    },
   ],
 
   skills: {
-    programmingLanguages: ["C (80%)", "C++ (83%)", "Java (78%)"],
-    frontend: ["HTML / CSS (90%)", "JavaScript (86%)", "React.JS (84%)"],
+    programmingLanguages: ["C (90%)", "C++ (80%)", "Java (85%)"],
+    frontend: ["HTML / CSS (90%)", "JavaScript (85%)", "React.JS (84%)"],
     backendAndDatabases: ["FastAPI (76%)", "MongoDB (75%)", "MySQL (78%)"],
     toolsAndPlatforms: ["Git (85%)", "VS Code (92%)", "AI Tools – Claude, Grok (82%)"],
     csFundamentals: [
@@ -172,10 +210,13 @@ const portfolioContext = {
     { title: "Generative AI Mastermind Workshop", provider: "Outskill", year: "2024–2025" },
     { title: "Internship Certificate", provider: "Wurkify", year: "2025" },
     { title: "Campus Mantri Certificate", provider: "GeeksForGeeks", year: "2024" },
+    { title: "Industrial Training – Mobile App Development in React Native", provider: "Skilloceans", year: "2026" },
+    { title: "ISRO Exhibition Coordinator", provider: "Indian Space Research Organisation (ISRO)", year: "Role: Exhibition Coordinator" },
+    { title: "Letter of Recommendation – Campus Mantri", provider: "GeeksforGeeks", year: "2026" },
   ],
 
   achievements: {
-    stats: { yearsExperience: "1+", certifications: "7+", projects: 3, awards: 2 },
+    stats: { yearsExperience: "1+", certifications: "10+", projects: 4, awards: 3 },
     highlights: [
       "Software Testing Intern at Wurkify (2025) — hands-on manual testing, test case design, and SDLC/STLC methodologies",
       "GeeksforGeeks Campus Mantri (2024) — recognized for leadership in promoting DSA culture and organizing campus coding events",

@@ -216,6 +216,22 @@ section,
     background: #ccc;
 }
 
+.btn-download-resume {
+    background: transparent;
+    color: #fff;
+    border: 1.5px solid rgba(255, 255, 255, 0.7);
+    border-radius: 40px;
+    padding: 14px 28px;
+    font-weight: 500;
+    gap: 8px;
+}
+
+.btn-download-resume:hover {
+    background: #fff;
+    color: #111;
+    border-color: #fff;
+}
+
 .btn-play-circle {
     background: #fff;
     color: #111;
@@ -1960,6 +1976,11 @@ footer p {
 
     .btn-view-work {
         padding: 12px 24px;
+        font-size: 0.92rem;
+    }
+
+    .btn-download-resume {
+        padding: 12px 20px;
         font-size: 0.92rem;
     }
 
